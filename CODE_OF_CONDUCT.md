@@ -20,7 +20,7 @@ The canton of St.Gallen retains all intellectual property and related rights of 
 
 Everyone accessing all or parts of the Program or participating in the Bug Bounty Program agrees to be bound by the provisions of this Code of Conduct and the [Bug Bounty Policy](./SECURITY.md#bug-bounty-policy).
 
-The canton of St.Gallen runs the Bug Bounty Program with support from Bug Bounty Switzerland AG. The decisions in the Bug Bounty Program are made by the canton of St.Gallen solely.
+The canton of St.Gallen runs the Bug Bounty Program with support from SignalFisher AG. The decisions in the Bug Bounty Program are made by the canton of St.Gallen solely.
 
 ## What you can expect from us
 
@@ -39,7 +39,7 @@ The canton of St.Gallen runs the Bug Bounty Program with support from Bug Bounty
 
 No registration is required for accessing the system, once disclosed publicly. However, you need to register if you want to participate in the Bug Bounty Program to be eligible to get rewards for valid vulnerabilities.
 
-You may register for the Bug Bounty Program on the [Bug Bounty Switzerland Platform](https://www.bugbounty.ch/kantonstgallen/).
+You may register for the Bug Bounty Program on the [SignalFisher Platform](https://signalfisher.com/programs/st-gallen-program).
 
 ## Scope
 
@@ -51,9 +51,9 @@ For more information about the details of the scope and on how to access the sys
 
 ## Submission Guidelines
 
-Findings need to be reported exclusively through the [Bug Bounty Switzerland Platform](https://www.bugbounty.ch/kantonstgallen/).
+Findings need to be reported exclusively through the [SignalFisher Platform](https://signalfisher.com/programs/st-gallen-program).
 
-Please ensure to report only findings having an impact on security of `E-Login`. Your report must contain a clear proof of concept that demonstrates the scenario. Findings which have no impact on security or which are purely theoretical are not eligible.
+Please ensure to report only findings having an impact on security of `E-Login`. Your report must include a clear proof of concept (PoC) with a demonstrable exploit that validates the described scenario and its security impact. Findings which have no impact on security or which are purely theoretical are not eligible.
 
 Your submission must contain the following details:
 - Attack scenario including impact on the product E-Login in form of a step-by-step procedure to reproduce the issue (if necessary, with the help of image or video material)
@@ -62,6 +62,8 @@ Your submission must contain the following details:
   - Technical studies on the matter
   - Conference papers
   - Any other information that might help us understand the vulnerability (e.g. integration / hardening guidelines from used components like Keycloak)
+
+**Important:** The use of automated tools in security research, including AI/LLM-assisted tools, is endorsed, provided that all activities comply with the Program Rules. All reported vulnerabilities, regardless of the tools or methods used to identify them, must be independently verified in the designated test environment and supported by reproducible technical evidence. Mass submissions of unverified or substantially similar findings are not acceptable and do not align with our expectations of responsible security research.
 
 ### Rewards
 
@@ -81,7 +83,7 @@ You are free to publish your findings only after allowing the canton of St.Galle
 
 The canton of St.Gallen values a constructive and fair collaboration with the participants. When acting in accordance with this Code of Conduct, the [Bug Bounty Policy](./SECURITY.md#bug-bounty-policy) and in compliance with the applicable laws, the canton of St.Gallen waives claims against the participants.
 
-Any non-compliance with this Code of Conduct, the [Bug Bounty Policy](./SECURITY.md#bug-bounty-policy), and the applicable laws may result in exclusion from the Program. For minor breaches, a warning may be issued. For severe breaches, the canton of St.Gallen reserves all rights provided by applicable laws.
+Any non-compliance with this Code of Conduct, the [Bug Bounty Policy](./SECURITY.md#bug-bounty-policy), or the applicable laws may result in enforcement actions proportionate to the severity and circumstances of the violation. Such actions may include, but are not limited to, warnings, rejection of submissions, temporary suspension, or permanent exclusion from the Bug Bounty Program. For severe breaches, the canton of St.Gallen reserves all rights provided by applicable laws.
 
 ## Applicable Law and Jurisdiction
 
