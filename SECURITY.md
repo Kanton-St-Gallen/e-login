@@ -56,7 +56,7 @@ All activities leading to the discovery of a vulnerability:
 - We reserve the right to terminate the Program at any moment and not accept nor award any new vulnerability reports. This termination will be announced by the canton of St.Gallen suitable means.
 - You must avoid tests that could cause degradation or interruption of our service (refrain from using automated tools and limit yourself about requests per second).
 - You must not leak, manipulate, or destroy any user data.
-- You must not be a former or current employee of the canton of St.Gallen (ownership of the application), the provider of the application, the operator of the application, Bug Bounty Switzerland, one of its contractors or project participants within the last six months.
+- You must not be a former or current employee of the canton of St.Gallen (ownership of the application), the provider of the application, the operator of the application, SignalFisher, one of its contractors or project participants within the last six months.
 -  Strictly follow a “report first” approach (in contrast to “exploit first”). All activities that are not absolutely necessary to identify vulnerability should be omitted and permission asked to further exploit.
 - Any vulnerability must be reported exclusively through the channel specified in the [Submission Guidelines (CoC)](./CODE_OF_CONDUCT.md#submission-guidelines).
 
@@ -107,6 +107,7 @@ Everything with a real impact on security of `E-Login` – e.g.:
 - CORS with demonstrated security impact
 - Broken access control: Horizontal and vertical privilege escalation
 - Open redirects
+- Verifiable technical evidence demonstrating that the vulnerability can be successfully exploited in the designated test environment. Evidence must include relevant requests and responses, used payloads, screenshots, logs, or executed exploit scripts with their observed results.
 
 ### Non-Qualifying Vulnerabilities
 
@@ -146,7 +147,7 @@ The Bug Bounty Grid defines in which framework and methodology bounties can be d
 
 |Scope|Low|Medium|High|Critical|
 |---|---|---|---|---|
-|E-Login|CHF 500|CHF 1'500|CHF 4'000|CHF 10'000|
+|E-Login|CHF 250|CHF 750|CHF 2'000|CHF 6'000|
 
 #### Eligibility Bounties
 
